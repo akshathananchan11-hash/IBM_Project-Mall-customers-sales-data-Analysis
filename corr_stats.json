@@ -1,0 +1,32 @@
+{
+  "Age vs Income": {
+    "r": -0.0124,
+    "r2": 0.0002,
+    "p_val": 0.8617,
+    "slope": -0.0233,
+    "intercept": 61.4656,
+    "strength": "Weak / None",
+    "direction": "negative",
+    "significant": false
+  },
+  "Age vs Score": {
+    "r": -0.3272,
+    "r2": 0.1071,
+    "p_val": 0.0,
+    "slope": -0.6049,
+    "intercept": 73.7012,
+    "strength": "Moderate",
+    "direction": "negative",
+    "significant": true
+  },
+  "Income vs Score": {
+    "r": 0.0099,
+    "r2": 0.0001,
+    "p_val": 0.8893,
+    "slope": 0.0097,
+    "intercept": 49.6104,
+    "strength": "Weak / None",
+    "direction": "positive",
+    "significant": false
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "Age": {
+    "mean": 38.85,
+    "median": 36.0,
+    "std": 13.97,
+    "min": 18,
+    "max": 70,
+    "Q1": 28.75,
+    "Q3": 49.0,
+    "IQR": 20.25,
+    "skew": 0.486,
+    "kurtosis": -0.672,
+    "outliers": 0,
+    "shape": "Right-skewed (positive)"
+  },
+  "Income": {
+    "mean": 60.56,
+    "median": 61.5,
+    "std": 26.26,
+    "min": 15,
+    "max": 137,
+    "Q1": 41.5,
+    "Q3": 78.0,
+    "IQR": 36.5,
+    "skew": 0.322,
+    "kurtosis": -0.098,
+    "outliers": 2,
+    "shape": "Right-skewed (positive)"
+  },
+  "Score": {
+    "mean": 50.2,
+    "median": 50.0,
+    "std": 25.82,
+    "min": 1,
+    "max": 99,
+    "Q1": 34.75,
+    "Q3": 73.0,
+    "IQR": 38.25,
+    "skew": -0.047,
+    "kurtosis": -0.827,
+    "outliers": 0,
+    "shape": "Approximately Symmetric"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "total_customers": 200,
+  "dropped_rows": 0,
+  "gender_counts": {
+    "Female": 112,
+    "Male": 88
+  },
+  "gender_pct": {
+    "Female": 56.0,
+    "Male": 44.0
+  },
+  "stats": {
+    "Age": {
+      "mean": 38.85,
+      "median": 36.0,
+      "std": 13.97,
+      "min": 18,
+      "max": 70,
+      "q25": 28.75,
+      "q75": 49.0
+    },
+    "Income": {
+      "mean": 60.56,
+      "median": 61.5,
+      "std": 26.26,
+      "min": 15,
+      "max": 137,
+      "q25": 41.5,
+      "q75": 78.0
+    },
+    "Score": {
+      "mean": 50.2,
+      "median": 50.0,
+      "std": 25.82,
+      "min": 1,
+      "max": 99,
+      "q25": 34.75,
+      "q75": 73.0
+    }
+  },
+  "age_group_counts": {
+    "<20": 12,
+    "20-29": 43,
+    "30-39": 61,
+    "40-49": 39,
+    "50-59": 25,
+    "60+": 20
+  },
+  "gender_stats": {
+    "avg_income": {
+      "Female": 59.25,
+      "Male": 62.23
+    },
+    "avg_score": {
+      "Female": 51.53,
+      "Male": 48.51
+    }
+  },
+  "correlation": {
+    "Age": {
+      "Age": 1.0,
+      "Income": -0.012,
+      "Score": -0.327
+    },
+    "Income": {
+      "Age": -0.012,
+      "Income": 1.0,
+      "Score": 0.01
+    },
+    "Score": {
+      "Age": -0.327,
+      "Income": 0.01,
+      "Score": 1.0
+    }
+  },
+  "cluster_summary": {
+    "Age": {
+      "Cluster A": 42.7,
+      "Cluster B": 32.7,
+      "Cluster C": 25.3,
+      "Cluster D": 41.1,
+      "Cluster E": 45.2
+    },
+    "Income": {
+      "Cluster A": 55.3,
+      "Cluster B": 86.5,
+      "Cluster C": 25.7,
+      "Cluster D": 88.2,
+      "Cluster E": 26.3
+    },
+    "Score": {
+      "Cluster A": 49.5,
+      "Cluster B": 82.1,
+      "Cluster C": 79.4,
+      "Cluster D": 17.1,
+      "Cluster E": 20.9
+    }
+  },
+  "best_k": 5
+}
